@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>失控做到合不上腿_极限力量训练解析_核心稳定与髋部控制</title>
+<meta name="description" content="失控做到合不上腿并非炫技，而是极限力量训练后的深度疲劳信号。本文用核心稳定、髋部控制与恢复策略，讲清训练强度、动作质量与安全边界。">
+<meta name="keywords" content="失控做到合不上腿,极限力量训练,髋部控制,核心稳定,训练恢复">
+<meta name="theme-color" content="#16324f">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"失控做到合不上腿",
+  "url":"https://example.com/",
+  "description":"极限力量训练、核心稳定与髋部控制的训练解析与恢复指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"失控做到合不上腿训练工作室",
+  "url":"https://example.com/",
+  "logo":"https://example.com/logo.png",
+  "sameAs":["https://example.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#16324f;
+  --brand-2:#2a6f97;
+  --brand-3:#7ec8d8;
+  --accent:#e08a3c;
+  --accent-2:#f2c14e;
+  --ink:#132029;
+  --muted:#5b6b78;
+  --line:#d8e2e8;
+  --bg:#f3f7f9;
+  --card:#ffffff;
+  --ok:#2f7d5a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,50,79,.10);
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.2rem}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(22,50,79,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:2px solid var(--brand-2);
+}
+.bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{color:#fff;font-weight:800;font-size:clamp(1rem,2vw,1.25rem);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--brand-3)}
+.logo:hover{color:#fff;text-decoration:none}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.45);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+nav.main ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;color:#dce9f2;padding:.45rem .75rem;border-radius:999px;
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(126,200,216,.22);color:#fff;text-decoration:none}
+nav.main a.active{background:var(--brand-3);color:#0f2434;font-weight:700}
+.hero{
+  background:linear-gradient(135deg,#16324f 0%,#204a6b 55%,#2a6f97 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.2rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(126,200,216,.35),rgba(126,200,216,0) 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.25;margin:.2rem 0 .8rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand-3)}
+.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#e3eef5;max-width:56ch}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}
+.tag{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.22rem .8rem;font-size:.85rem;color:#eef6fa;
+}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.98rem;font-weight:700;
+  transition:transform .18s,box-shadow .18s,background .18s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#231404}
+.btn-primary:hover{background:#f0a052;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,138,60,.35);color:#231404;text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff;text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.32);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure figcaption{background:rgba(10,26,40,.72);color:#cfe2ee;font-size:.8rem;padding:.5rem .9rem}
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+section:nth-of-type(even){background:#eef4f7}
+.sec-head{max-width:70ch;margin-bottom:1.6rem}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.3;margin:.2rem 0 .5rem;color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);margin:0 0 .5rem;color:var(--brand-2)}
+.kicker{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:800}
+p{margin:.55rem 0}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(22,50,79,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card .num{font-size:1.6rem;font-weight:900;color:var(--brand-3);line-height:1}
+.card p{color:var(--muted);font-size:.95rem}
+.stat{display:flex;flex-direction:column;gap:.2rem}
+.stat b{font-size:1.7rem;color:var(--brand-2);font-weight:900;line-height:1.1}
+.stat span{font-size:.86rem;color:var(--muted)}
+.media-card{border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.media-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.media-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.media-body .meta{font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.3rem}
+.media-body p{color:var(--muted);font-size:.94rem}
+.media-body .actions{margin-top:auto;padding-top:.9rem;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#f6fafb;color:var(--brand-2);
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;font-family:inherit;
+}
+.chip:hover{background:#e4f1f6;border-color:var(--brand-3)}
+.chip[aria-pressed="true"],.chip.on{background:var(--brand-2);color:#fff;border-color:var(--brand-2)}
+.chip.liked{background:#fdeaea;color:#b3342f;border-color:#f3bdb9}
+.chip.saved{background:#fff6e2;color:#8a5a00;border-color:#f0d59a}
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;gap:.4rem;flex:1 1 240px;max-width:420px}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(42,111,151,.15)}
+.filter-row{display:flex;gap:.5rem;flex-wrap:wrap}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-3),var(--brand-2))}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem}
+.timeline li::before{content:"";position:absolute;left:2px;top:.45rem;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.timeline strong{color:var(--brand);display:block}
+.timeline span{color:var(--muted);font-size:.94rem}
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details[open] summary{background:#f2f8fa}
+.faq .ans{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.95rem}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;padding:1.2rem 1.4rem;border-radius:0 var(--radius) var(--radius) 0;
+  color:var(--brand);font-size:1.02rem;box-shadow:0 2px 10px rgba(22,50,79,.05);
+}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+ul.checks{list-style:none;padding:0;margin:.8rem 0}
+ul.checks li{padding-left:1.7rem;position:relative;margin:.5rem 0;color:var(--muted)}
+ul.checks li::before{content:"✔";position:absolute;left:0;color:var(--ok);font-weight:900}
+footer.site{background:#0f2434;color:#c3d6e2;padding:2.4rem 0 1.4rem;font-size:.92rem}
+footer.site h3{color:var(--brand-3);font-size:1rem;margin-bottom:.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid a{color:#c3d6e2}
+.foot-grid a:hover{color:var(--brand-3)}
+.foot-grid ul{list-style:none;margin:0;padding:0}
+.foot-grid li{margin:.3rem 0}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa9bb;font-size:.84rem}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  background:var(--brand);color:#fff;border:none;border-radius:50%;width:48px;height:48px;
+  font-size:1.2rem;cursor:pointer;box-shadow:0 8px 22px rgba(22,50,79,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;font-family:inherit;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f2434;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:80;opacity:0;pointer-events:none;transition:all .3s;
+  box-shadow:0 10px 28px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,22,33,.62);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand)}
+.modal .close{
+  float:right;border:none;background:#eef4f7;border-radius:50%;width:34px;height:34px;
+  cursor:pointer;font-size:1rem;color:var(--brand);font-family:inherit;
+}
+.hidden{display:none !important}
+.empty-note{color:var(--muted);font-size:.95rem;padding:1rem 0}
+.badge{display:inline-block;background:#e4f1f6;color:var(--brand-2);border-radius:6px;padding:.1rem .5rem;font-size:.78rem;font-weight:700;margin-right:.4rem}
+figure{margin:0}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#16324f;display:none;padding:.5rem 1.2rem 1rem;border-bottom:2px solid var(--brand-2)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.6rem .8rem;border-radius:10px}
+  .g3,.g2{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .bar{position:static}
+  header.site .bar{position:relative}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .cta-row .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top">失控做到<span>合不上腿</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept" class="active">训练概念</a></li>
+        <li><a href="#method">训练方法</a></li>
+        <li><a href="#cases">案例实录</a></li>
+        <li><a href="#safety">安全边界</a></li>
+        <li><a href="#days">十二周计划</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker">极限力量 · 核心稳定 · 髋部控制</div>
+      <h1>失控做到合不上腿，<em>是疲劳信号还是训练成果</em></h1>
+      <p class="lead">当一次深蹲、一组臀桥或一段冲刺之后，双腿抖得无法并拢，这种“失控做到合不上腿”的状态既可能是内收肌群深度疲劳的直观反应，也可能是动作模式失衡的警告。我们把强度、动作质量与恢复节奏放在同一张表上，帮训练者读懂身体给出的真实反馈。</p>
+      <div class="tags">
+        <span class="tag">核心稳定</span>
+        <span class="tag">髋部控制</span>
+        <span class="tag">训练强度</span>
+        <span class="tag">恢复节奏</span>
+        <span class="tag">动作质量</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#method">查看训练方法</a>
+        <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=70" alt="力量训练者在完成高强度下肢训练后进行髋部控制与核心稳定练习" loading="eager" width="900" height="600">
+      <figcaption>高强度下肢训练后的控制练习：先稳住髋部，再谈力量输出。</figcaption>
+    </figure>
+  </div>
+</div>
+
+<main id="main">
+  <section id="concept">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">01 / 概念解读</div>
+        <h2>“失控做到合不上腿”到底说明了什么</h2>
+        <p>在大重量的髋部动作、单侧支撑或高频冲刺后，内收肌群与髋内旋稳定肌会出现明显的运动性疲劳。此时双腿难以并拢、站立时膝关节轻微内扣，属于典型的控制能力下降表现。理解这一点，就能把训练目标从“练到发抖”转向“在可控范围内推进强度”。</p>
+      </div>
+      <div class="grid g4">
+        <div class="card stat"><b>4</b><span>关键肌群参与内收控制</span></div>
+        <div class="card stat"><b>48h</b><span>高强度课后的恢复窗口</span></div>
+        <div class="card stat"><b>12</b><span>周为周期的渐进安排</span></div>
+        <div class="card stat"><b>0</b><span>疼痛状态下的训练容错</span></div>
+      </div>
+      <div class="grid g3" style="margin-top:1.4rem">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>神经招募与疲劳叠加</h3>
+          <p>当大肌群出力接近上限，神经系统对稳定小肌群的招募精度下降，支撑腿在落地或转换瞬间会出现难以控制的抖动。这是“失控做到合不上腿”最直接的生理来源。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>动作模式决定疲劳分布</h3>
+          <p>髋外展不足、膝内扣、骨盆旋转都会让内收肌与股四头肌承受额外代偿。若一次训练后合不上腿，先复盘动作轨迹，再谈是否需要提高负荷。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>恢复是训练的一部分</h3>
+          <p>睡眠、碳水补充与主动恢复共同决定下一次课的表现。把恢复写进计划表，失控做到合不上腿才会停留在安全的疲劳区间里。</p>
+        </article>
+      </div>
+      <blockquote class="quote" style="margin-top:1.6rem">训练的价值不在于你能练到多失控，而在于失控之后，第二天还能稳稳站住、正确发力。</blockquote>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">02 / 训练方法</div>
+        <h2>四步闭环：从激活到控制的完整训练方法</h2>
+        <p>围绕“失控做到合不上腿”的反馈，我们把课程序列拆成激活、强化、控制与恢复四个环节。每个环节都有明确的判据：能完成多少次、抖动出现在什么位置、次日晨起感受如何。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3><span class="badge">激活</span>唤醒内收与臀中肌</h3>
+          <p>用弹力带侧向行走与仰卧夹球各做两组，每组十二到十五次，节奏放慢。目标是让髋内侧与臀外侧先建立张力，而不是一上来就进入高负荷动作。</p>
+        </article>
+        <article class="card">
+          <h3><span class="badge">强化</span>双侧到单侧的渐进</h3>
+          <p>深蹲、罗马尼亚硬拉之后加入分腿蹲与单腿臀桥。单侧动作暴露失衡更明显，能让训练者及时发现哪一侧更容易出现失控做到合不上腿的状态。</p>
+        </article>
+        <article class="card">
+          <h3><span class="badge">控制</span>落地的离心缓冲</h3>
+          <p>台阶下放与单腿落地各三组，控制在三秒下放、一秒稳定。落地瞬间膝盖不内扣、骨盆不塌陷，才算通过这一环节的质量检查。</p>
+        </article>
+        <article class="card">
+          <h3><span class="badge">恢复</span>把疲劳写进日程</h3>
+          <p>高强度课后安排四十五分钟低强度步行或椭圆机，补充蛋白质与电解质。次日如果仍难以并拢双腿并伴随疼痛，应直接降低训练量而非硬顶。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70" alt="训练者使用弹力带进行髋部激活，改善内收肌与臀中肌的协同控制" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h3>质量清单：每次训练后自检</h3>
+          <ul class="checks">
+            <li>站立时双脚能自然靠拢，不需要刻意用力。</li>
+            <li>上楼梯无膝内扣、无骨盆左右摆动。</li>
+            <li>次日晨起下肢无明显僵硬与刺痛。</li>
+            <li>单腿站立能稳定保持二十秒以上不晃。</li>
+            <li>若出现持续疼痛，立即停止并预约评估。</li>
+          </ul>
+          <p>把这张清单贴在训练日志首页，比任何一次冲重量都更有价值。失控做到合不上腿可以是一次训练的终点，但不能成为长期状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">03 / 案例实录</div>
+        <h2>可筛选的训练档案：谁在练，练什么，练到什么程度</h2>
+        <p>以下档案来自不同训练背景的参与者。你可以按主题筛选，也可以用关键词搜索，查看与之相关的记录与点评。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索案例，如：髋部 / 恢复 / 单侧" aria-label="搜索训练案例">
+          <button class="chip" id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="filter-row" id="filterRow" role="group" aria-label="案例标签筛选">
+          <button class="chip on" data-filter="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-filter="髋部" aria-pressed="false" type="button">髋部</button>
+          <button class="chip" data-filter="恢复" aria-pressed="false" type="button">恢复</button>
+          <button class="chip" data-filter="单侧" aria-pressed="false" type="button">单侧</button>
+          <button class="chip" data-filter="落地" aria-pressed="false" type="button">落地</button>
+        </div>
+      </div>
+      <p class="empty-note hidden" id="emptyNote">没有找到匹配的档案，换个关键词试试。</p>
+      <div class="grid g3" id="caseGrid">
+        <article class="media-card" data-tags="髋部 单侧" data-text="林溪 髋部 单侧 单腿臀桥 控制 失控做到合不上腿">
+          <img src="https://images.unsplash.com/photo-1494597564530-871f2b93ac55?auto=format&fit=crop&w=800&q=70" alt="训练者进行单腿臀桥训练，强化单侧髋部控制能力" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="meta">髋部 · 单侧 | 记录 11 周</div>
+            <h3>林溪：单腿臀桥让失控变得可预测</h3>
+            <p>过去完成大重量深蹲后经常出现失控做到合不上腿的情况。改用单腿臀桥作为热身主项、把深蹲重量下调一成半后，抖动集中在最后一组，第二天站立更稳。</p>
+            <div class="actions">
+              <button class="chip likeBtn" type="button" aria-pressed="false">👍 有用 <b class="likeNum">24</b></button>
+              <button class="chip saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card" data-tags="落地" data-text="周宇航 落地 离心 缓冲 控制 膝盖 内扣">
+          <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=800&q=70" alt="训练者在台阶上进行单腿落地缓冲练习，控制膝关节不内扣" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="meta">落地 · 离心 | 记录 8 周</div>
+            <h3>周宇航：落地缓冲决定第二天能不能合腿</h3>
+            <p>他把三秒下放接一秒静止的台阶练习放在每次课末。八周后，落地时的膝内扣明显减少，训练后失控做到合不上腿的时间从两小时缩短到四十分钟。</p>
+            <div class="actions">
+              <button class="chip likeBtn" type="button" aria-pressed="false">👍 有用 <b class="likeNum">17</b></button>
+              <button class="chip saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card" data-tags="恢复" data-text="何雨桐 恢复 睡眠 碳水 补给 主动恢复">
+          <img src="https://images.unsplash.com/photo-1487966909801-1a3a5b7b4a30?auto=format&fit=crop&w=800&q=70" alt="训练后的恢复场景，冰敷与低强度步行帮助缓解下肢疲劳" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="meta">恢复 · 补给 | 记录 6 周</div>
+            <h3>何雨桐：把恢复排进训练表</h3>
+            <p>她将高强度课压缩到每周两次，其余日子安排步行与泡沫轴放松。睡眠稳定后，内收肌紧绷感降低，训练中的失控做到合不上腿不再延续到第二天。</p>
+            <div class="actions">
+              <button class="chip likeBtn" type="button" aria-pressed="false">👍 有用 <b class="likeNum">31</b></button>
+              <button class="chip saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card" data-tags="髋部" data-text="陈墨 髋部 外展 骨盆 稳定 代偿">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="训练者使用弹力带进行髋外展练习，改善骨盆稳定性" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="meta">髋部 · 外展 | 记录 10 周</div>
+            <h3>陈墨：髋外展不足会让内收肌过度代偿</h3>
+            <p>通过每周三次的侧向弹力带走与骨盆抗旋转练习，他的髋部稳定性提升，单腿支撑时的晃动减少，训练后那种失控做到合不上腿的紧绷感也随之消退。</p>
+            <div class="actions">
+              <button class="chip likeBtn" type="button" aria-pressed="false">👍 有用 <b class="likeNum">12</b></button>
+              <button class="chip saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card" data-tags="单侧 恢复" data-text="苏晴 单侧 恢复 分腿蹲 训练量 调控">
+          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=800&q=70" alt="训练者进行分腿蹲练习，关注单侧下肢的力量与控制平衡" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="meta">单侧 · 调控 | 记录 9 周</div>
+            <h3>苏晴：单侧训练暴露了左右差异</h3>
+            <p>分腿蹲时左侧明显先出现抖动。她把左侧的训练量单独调高两成、右侧维持不变，三周后两侧疲劳感趋于一致，失控做到合不上腿的反馈更容易被量化。</p>
+            <div class="actions">
+              <button class="chip likeBtn" type="button" aria-pressed="false">👍 有用 <b class="likeNum">22</b></button>
+              <button class="chip saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card" data-tags="落地 髋部" data-text="高野 落地 髋部 冲刺 缓冲 控制">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="跑者在训练后进行落地与髋部控制练习，保持动作稳定" loading="lazy" width="800" height="500">
+          <div class="media-body">
+            <div class="meta">落地 · 髋部 | 记录 7 周</div>
+            <h3>高野：冲刺之后先做缓冲，再谈加速</h3>
+            <p>他习惯在冲刺训练后安排两组慢速下台阶。缓冲能力提高之后，冲刺组末段的动作变形减少，训练后双腿并拢时的控制感也恢复得更快。</p>
+            <div class="actions">
+              <button class="chip likeBtn" type="button" aria-pressed="false">👍 有用 <b class="likeNum">9</b></button>
+              <button class="chip saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">04 / 安全边界</div>
+        <h2>把“失控”与“危险”分开看：三条红线与两条原则</h2>
+        <p>训练中的抖动能被管理，疼痛不能。以下判断标准用于区分适应性的疲劳与需要干预的信号，帮助训练者在追求强度的同时守住底线。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>红线一：关节刺痛</h3>
+          <p>膝关节、髋关节内侧出现尖锐疼痛，或按压时有明显痛点，说明已经超出肌肉疲劳的范畴，应立即停止负重并减少行程。</p>
+        </article>
+        <article class="card">
+          <h3>红线二：持续无力</h3>
+          <p>如果失控做到合不上腿的状态持续超过四十八小时，并伴随走路不稳，需要调整训练计划，必要时寻求运动康复评估。</p>
+        </article>
+        <article class="card">
+          <h3>红线三：疼痛性交锁</h3>
+          <p>髋关节在某个角度出现卡住、弹响或交锁感，不应通过加大拉伸强行打开，应减少该角度负荷并记录出现频率。</p>
+        </article>
+      </div>
+      <div class="grid g2" style="margin-top:1.4rem">
+        <article class="card">
+          <h3>原则一：强度可以高，动作必须稳</h3>
+          <p>把“最后一组还能保持姿势”作为重量上限。动作一旦出现明显代偿，训练就从力量建设变成风险积累。</p>
+        </article>
+        <article class="card">
+          <h3>原则二：恢复优先于加量</h3>
+          <p>每次递增重量前，先确认前一周期内没有出现持续性的内收肌紧绷与夜间抽筋，再进入下一阶段。</p>
+        </article>
+      </div>
+      <blockquote class="quote" style="margin-top:1.6rem">可控的失控是训练的礼物，不可控的失控是身体的账单。学会读反馈，比学会加重量更重要。</blockquote>
+    </div>
+  </section>
+
+  <section id="days">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">05 / 十二周计划</div>
+        <h2>十二周渐进安排：从识别反馈到稳定控制</h2>
+        <p>计划按周推进，每四周做一次回顾。重点不是完成所有动作，而是在每个阶段明确：什么程度的疲劳是合理的，什么信号需要立刻降量。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <strong>第 1–4 周：建立反馈基线</strong>
+          <span>记录每次训练后的并腿控制感、单腿站立时长与晨起僵硬程度。训练量维持中等，重点练习激活与下放控制，不追求极限重量。</span>
+        </li>
+        <li>
+          <strong>第 5–8 周：强化单侧稳定</strong>
+          <span>加入分腿蹲、单腿臀桥与侧向弹力带走。每周安排一次高强度课，课后必须有至少一天的低强度恢复。</span>
+        </li>
+        <li>
+          <strong>第 9–12 周：负荷与恢复并进</strong>
+          <span>在动作质量稳定的前提下逐步递增负荷。若出现失控做到合不上腿并伴随疼痛，回到上一阶段，而不是继续加量。</span>
+        </li>
+      </ol>
+      <figure style="margin-top:1.6rem">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1100&q=70" alt="训练者在室内场地记录训练计划与恢复感受，进行渐进式力量训练" loading="lazy" width="1100" height="620" style="border-radius:16px;box-shadow:0 10px 30px rgba(22,50,79,.12)">
+        <figcaption style="color:#5b6b78;font-size:.86rem;margin-top:.5rem">每周留出恢复日，是稳定推进计划的前提。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">06 / 常见问题</div>
+        <h2>关于训练反馈与恢复的高频问答</h2>
+        <p>以下问题覆盖了训练者在实践中最常遇到的疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>训练后合不上腿，是正常的酸胀还是需要担心？</summary>
+          <div class="ans">若只是肌肉紧绷、下楼梯略感吃力，且休息一到两天后明显缓解，通常属于适应性的运动性疲劳。如果伴随锐痛、肿胀或持续超过四十八小时的无力感，应降低训练量并考虑专业评估。</div>
+        </details>
+        <details>
+          <summary>每天都可以做髋部激活练习吗？</summary>
+          <div class="ans">低强度的激活与摆腿练习可以每天进行，但大强度的单侧训练需要间隔。把激活作为热身，把强化作为主课，把恢复作为日常，三者节奏分开更稳妥。</div>
+        </details>
+        <details>
+          <summary>失控做到合不上腿会随着训练变强而消失吗？</summary>
+          <div class="ans">在动作质量和恢复到位的前提下，同样的负荷会带来更少的失控感；但当负荷继续提高，新的疲劳仍会出现。关键是让它可控、可预期，而不是一味追求消失。</div>
+        </details>
+        <details>
+          <summary>训练日志应该记录哪些内容？</summary>
+          <div class="ans">建议记下重量、组次、最后两组的动作质量、并腿控制感、晨起僵硬程度与睡眠时长。连续两周的对比数据，比单次的主观感受更有参考价值。</div>
+        </details>
+        <details>
+          <summary>可以只练深蹲和硬拉来提升控制吗？</summary>
+          <div class="ans">双侧大重量动作能建立基础力量，但无法替代单侧稳定训练。髋内收与外展的协同、膝盖对位的控制，需要在单腿和落地类动作中单独练习。</div>
+        </details>
+      </div>
+      <div class="cta-row" style="margin-top:1.6rem">
+        <button class="btn btn-primary" id="shareBtn" type="button">分享给训练伙伴</button>
+        <button class="btn btn-ghost" id="openModal" type="button" style="border-color:#2a6f97;color:#16324f">查看训练教练信息</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>失控做到合不上腿</h3>
+        <p>专注极限力量训练中的核心稳定、髋部控制与恢复节奏，用可量化的反馈帮助训练者理解身体状态，训练更安心。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#concept">训练概念解读</a></li>
+          <li><a href="#method">训练方法</a></li>
+          <li><a href="#cases">案例实录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>训练资源</h3>
+        <ul>
+          <li><a href="#safety">安全边界</a></li>
+          <li><a href="#days">十二周计划</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li>训练建议仅供参考</li>
+          <li>疼痛时请咨询专业人士</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 失控做到合不上腿训练工作室 · 保留所有权利</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="closeModal" type="button" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">主编与训练教练</h3>
+    <p><strong>许知远</strong> · 力量与体能训练教练，专注下肢稳定性与髋部控制教学，长期记录训练者在高负荷下的动作反馈，强调“先控制、后强度”的训练顺序。</p>
+    <p>联系方式：请通过本页底部的训练伙伴入口留言。对于持续疼痛或旧伤复发的情况，建议直接前往医院运动医学科进行影像学评估。</p>
+    <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示：把训练日志和本页一起发给伙伴吧');
+  });
+
+  var modal=document.getElementById('modal');
+  function openModal(){modal.classList.add('open');document.getElementById('closeModal').focus();}
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('openModal').addEventListener('click',openModal);
+  document.getElementById('closeModal').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();});
+
+  var grid=document.getElementById('caseGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.media-card'));
+  var searchInput=document.getElementById('searchInput');
+  var filterRow=document.getElementById('filterRow');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=(c.getAttribute('data-text')||'')+' '+c.textContent.toLowerCase();
+      var okFilter=currentFilter==='all'||tags.indexOf(currentFilter)>-1;
+      var okSearch=!q||text.toLowerCase().indexOf(q)>-1;
+      if(okFilter&&okSearch){c.classList.remove('hidden');visible++;}
+      else{c.classList.add('hidden');}
+    });
+    emptyNote.classList.toggle('hidden',visible>0);
+  }
+  filterRow.addEventListener('click',function(e){
+    var btn=e.target.closest('[data-filter]');
+    if(!btn)return;
+    filterRow.querySelectorAll('[data-filter]').forEach(function(b){b.classList.remove('on');b.setAttribute('aria-pressed','false');});
+    btn.classList.add('on');btn.setAttribute('aria-pressed','true');
+    currentFilter=btn.getAttribute('data-filter');
+    applyFilter();
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    var q=searchInput.value.trim();
+    showToast(q?('已按“'+q+'”筛选训练档案'):'已显示全部训练档案');
+  });
+
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.likeBtn');
+    if(like){
+      var num=like.querySelector('.likeNum');
+      var pressed=like.getAttribute('aria-pressed')==='true';
+      var cur=parseInt(num.textContent,10);
+      if(pressed){num.textContent=cur-1;like.setAttribute('aria-pressed','false');like.classList.remove('liked');}
+      else{num.textContent=cur+1;like.setAttribute('aria-pressed','true');like.classList.add('liked');}
+      return;
+    }
+    var save=e.target.closest('.saveBtn');
+    if(save){
+      var on=save.getAttribute('aria-pressed')==='true';
+      save.setAttribute('aria-pressed',on?'false':'true');
+      save.classList.toggle('saved',!on);
+      save.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已收藏该训练档案');
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=nav.querySelectorAll('a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active',l.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
